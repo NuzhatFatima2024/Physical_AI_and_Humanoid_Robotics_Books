@@ -1,0 +1,180 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/hackathone/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/hackathone/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "intro",
+              "path": "/hackathone/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module1/first-humanoid-controller",
+              "path": "/hackathone/docs/module1/first-humanoid-controller",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module1/introduction-to-ros2",
+              "path": "/hackathone/docs/module1/introduction-to-ros2",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module1/robot-description-systems",
+              "path": "/hackathone/docs/module1/robot-description-systems",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module1/ros2-nodes-python",
+              "path": "/hackathone/docs/module1/ros2-nodes-python",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module1/ros2-packages-launch",
+              "path": "/hackathone/docs/module1/ros2-packages-launch",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module2/creating-environments",
+              "path": "/hackathone/docs/module2/creating-environments",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module2/gazebo-fundamentals",
+              "path": "/hackathone/docs/module2/gazebo-fundamentals",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module2/humanoid-digital-twin",
+              "path": "/hackathone/docs/module2/humanoid-digital-twin",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module2/intro-digital-twin",
+              "path": "/hackathone/docs/module2/intro-digital-twin",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module2/simulated-sensors",
+              "path": "/hackathone/docs/module2/simulated-sensors",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module2/unity-hri",
+              "path": "/hackathone/docs/module2/unity-hri",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module3/isaac-ros-perception",
+              "path": "/hackathone/docs/module3/isaac-ros-perception",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module3/isaac-sim-overview",
+              "path": "/hackathone/docs/module3/isaac-sim-overview",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module3/navigation-2",
+              "path": "/hackathone/docs/module3/navigation-2",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module3/navigation-demo",
+              "path": "/hackathone/docs/module3/navigation-demo",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module3/reinforcement-learning",
+              "path": "/hackathone/docs/module3/reinforcement-learning",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module3/sim-to-real-transfer",
+              "path": "/hackathone/docs/module3/sim-to-real-transfer",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module4/autonomous-humanoid-project",
+              "path": "/hackathone/docs/module4/autonomous-humanoid-project",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module4/cognitive-planning",
+              "path": "/hackathone/docs/module4/cognitive-planning",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module4/full-autonomy-system",
+              "path": "/hackathone/docs/module4/full-autonomy-system",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module4/intro-vla-robots",
+              "path": "/hackathone/docs/module4/intro-vla-robots",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module4/vision-language-fusion",
+              "path": "/hackathone/docs/module4/vision-language-fusion",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module4/voice-to-action",
+              "path": "/hackathone/docs/module4/voice-to-action",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-basics/congratulations",
+              "path": "/hackathone/docs/tutorial-basics/congratulations"
+            },
+            {
+              "id": "tutorial-basics/create-a-blog-post",
+              "path": "/hackathone/docs/tutorial-basics/create-a-blog-post"
+            },
+            {
+              "id": "tutorial-basics/create-a-document",
+              "path": "/hackathone/docs/tutorial-basics/create-a-document"
+            },
+            {
+              "id": "tutorial-basics/create-a-page",
+              "path": "/hackathone/docs/tutorial-basics/create-a-page"
+            },
+            {
+              "id": "tutorial-basics/deploy-your-site",
+              "path": "/hackathone/docs/tutorial-basics/deploy-your-site"
+            },
+            {
+              "id": "tutorial-basics/markdown-features",
+              "path": "/hackathone/docs/tutorial-basics/markdown-features"
+            },
+            {
+              "id": "tutorial-extras/manage-docs-versions",
+              "path": "/hackathone/docs/tutorial-extras/manage-docs-versions"
+            },
+            {
+              "id": "tutorial-extras/translate-your-site",
+              "path": "/hackathone/docs/tutorial-extras/translate-your-site"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/hackathone/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

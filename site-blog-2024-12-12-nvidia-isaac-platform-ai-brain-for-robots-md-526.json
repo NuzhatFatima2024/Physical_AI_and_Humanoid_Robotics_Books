@@ -1,0 +1,74 @@
+{
+  "permalink": "/hackathone/blog/nvidia-isaac-platform-ai-brain-for-robots",
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/blog/2024-12-12-nvidia-isaac-platform-ai-brain-for-robots.md",
+  "source": "@site/blog/2024-12-12-nvidia-isaac-platform-ai-brain-for-robots.md",
+  "title": "NVIDIA Isaac Platform: The AI Brain Behind Intelligent Robots",
+  "description": "The NVIDIA Isaac Platform represents a quantum leap in robotics artificial intelligence, providing the computational power and software tools needed to create truly intelligent robotic systems. For humanoid robots that must perceive, reason, and act in complex environments, Isaac provides the AI brain necessary to achieve autonomy.",
+  "date": "2024-12-12T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": false,
+      "label": "NVIDIA Isaac",
+      "permalink": "/hackathone/blog/tags/nvidia-isaac",
+      "description": "NVIDIA Isaac Platform for robotics AI and perception"
+    },
+    {
+      "inline": false,
+      "label": "Artificial Intelligence",
+      "permalink": "/hackathone/blog/tags/ai",
+      "description": "Content about AI in robotics, machine learning, and autonomous systems"
+    },
+    {
+      "inline": false,
+      "label": "Robotics",
+      "permalink": "/hackathone/blog/tags/robotics",
+      "description": "General robotics topics"
+    },
+    {
+      "inline": false,
+      "label": "Computer Vision",
+      "permalink": "/hackathone/blog/tags/computer-vision",
+      "description": "Visual perception systems for robotics"
+    },
+    {
+      "inline": false,
+      "label": "Perception",
+      "permalink": "/hackathone/blog/tags/perception",
+      "description": "Robotic perception systems"
+    }
+  ],
+  "readingTime": 3.09,
+  "hasTruncateMarker": true,
+  "authors": [
+    {
+      "name": "Panaversity Team",
+      "title": "Robotics and AI Education",
+      "page": null,
+      "imageURL": "/hackathone/img/robotics-icon.png",
+      "key": "panaversity"
+    }
+  ],
+  "frontMatter": {
+    "slug": "nvidia-isaac-platform-ai-brain-for-robots",
+    "title": "NVIDIA Isaac Platform: The AI Brain Behind Intelligent Robots",
+    "authors": [
+      "panaversity"
+    ],
+    "tags": [
+      "nvidia-isaac",
+      "ai",
+      "robotics",
+      "computer-vision",
+      "perception"
+    ]
+  },
+  "unlisted": false,
+  "prevItem": {
+    "title": "From Modules to Reality: Integrating Humanoid Robotics Systems",
+    "permalink": "/hackathone/blog/from-modules-to-reality-integrating-humanoid-robotics-systems"
+  },
+  "nextItem": {
+    "title": "The Rise of Humanoid Robots - Transforming Industries and Society",
+    "permalink": "/hackathone/blog/the-rise-of-humanoid-robots"
+  }
+}

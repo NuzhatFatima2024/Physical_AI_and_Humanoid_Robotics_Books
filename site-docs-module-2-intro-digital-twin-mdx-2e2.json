@@ -1,0 +1,27 @@
+{
+  "id": "module2/intro-digital-twin",
+  "title": "Introduction to the Digital Twin Concept",
+  "description": "What is a Digital Twin?",
+  "source": "@site/docs/module2/intro-digital-twin.mdx",
+  "sourceDirName": "module2",
+  "slug": "/module2/intro-digital-twin",
+  "permalink": "/hackathone/docs/module2/intro-digital-twin",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module2/intro-digital-twin.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Hands-on: Your First Humanoid Controller",
+    "permalink": "/hackathone/docs/module1/first-humanoid-controller"
+  },
+  "next": {
+    "title": "Gazebo Simulation Fundamentals",
+    "permalink": "/hackathone/docs/module2/gazebo-fundamentals"
+  }
+}

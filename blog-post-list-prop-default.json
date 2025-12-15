@@ -1,0 +1,41 @@
+{
+  "title": "Robotics Articles",
+  "items": [
+    {
+      "title": "Digital Twins in Robotics: Bridging Simulation and Reality",
+      "permalink": "/hackathone/blog/digital-twins-in-robotics-simulation-and-reality",
+      "unlisted": false,
+      "date": "2025-01-12T00:00:00.000Z"
+    },
+    {
+      "title": "From Modules to Reality: Integrating Humanoid Robotics Systems",
+      "permalink": "/hackathone/blog/from-modules-to-reality-integrating-humanoid-robotics-systems",
+      "unlisted": false,
+      "date": "2025-01-12T00:00:00.000Z"
+    },
+    {
+      "title": "NVIDIA Isaac Platform: The AI Brain Behind Intelligent Robots",
+      "permalink": "/hackathone/blog/nvidia-isaac-platform-ai-brain-for-robots",
+      "unlisted": false,
+      "date": "2025-01-12T00:00:00.000Z"
+    },
+    {
+      "title": "The Rise of Humanoid Robots - Transforming Industries and Society",
+      "permalink": "/hackathone/blog/the-rise-of-humanoid-robots",
+      "unlisted": false,
+      "date": "2025-01-12T00:00:00.000Z"
+    },
+    {
+      "title": "Understanding ROS 2: The Foundation of Modern Humanoid Robotics",
+      "permalink": "/hackathone/blog/understanding-ros2-for-humanoid-robotics",
+      "unlisted": false,
+      "date": "2025-01-12T00:00:00.000Z"
+    },
+    {
+      "title": "Vision-Language-Action Models: The Future of Natural Human-Robot Interaction",
+      "permalink": "/hackathone/blog/vision-language-action-models-the-future-of-robotics",
+      "unlisted": false,
+      "date": "2025-01-12T00:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "module2/creating-environments",
+  "title": "Creating Environments & Obstacles",
+  "description": "The Importance of Diverse Environments",
+  "source": "@site/docs/module2/creating-environments.mdx",
+  "sourceDirName": "module2",
+  "slug": "/module2/creating-environments",
+  "permalink": "/hackathone/docs/module2/creating-environments",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module2/creating-environments.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Gazebo Simulation Fundamentals",
+    "permalink": "/hackathone/docs/module2/gazebo-fundamentals"
+  },
+  "next": {
+    "title": "Simulated Sensors",
+    "permalink": "/hackathone/docs/module2/simulated-sensors"
+  }
+}

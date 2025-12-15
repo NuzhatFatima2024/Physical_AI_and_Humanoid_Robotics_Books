@@ -1,0 +1,49 @@
+{
+  "permalink": "/hackathone/blog/the-rise-of-humanoid-robots",
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/blog/2025-01-12-the-rise-of-humanoid-robots.md",
+  "source": "@site/blog/2025-01-12-the-rise-of-humanoid-robots.md",
+  "title": "The Rise of Humanoid Robots - Transforming Industries and Society",
+  "description": "Humanoid robots represent one of the most exciting frontiers in robotics and artificial intelligence today. These human-like machines are not just fascinating technological achievements but also hold immense potential to transform industries, assist humanity, and reshape our relationship with technology.",
+  "date": "2025-01-12T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": false,
+      "label": "Humanoid Robotics",
+      "permalink": "/hackathone/blog/tags/humanoid-robotics",
+      "description": "Articles about humanoid robotics, bipedal locomotion, and human-like robots"
+    },
+    {
+      "inline": false,
+      "label": "Artificial Intelligence",
+      "permalink": "/hackathone/blog/tags/ai",
+      "description": "Content about AI in robotics, machine learning, and autonomous systems"
+    },
+    {
+      "inline": false,
+      "label": "Future Tech",
+      "permalink": "/hackathone/blog/tags/future-tech",
+      "description": "Emerging technologies in robotics"
+    }
+  ],
+  "readingTime": 2.27,
+  "hasTruncateMarker": true,
+  "authors": [],
+  "frontMatter": {
+    "slug": "the-rise-of-humanoid-robots",
+    "title": "The Rise of Humanoid Robots - Transforming Industries and Society",
+    "tags": [
+      "humanoid-robotics",
+      "ai",
+      "future-tech"
+    ]
+  },
+  "unlisted": false,
+  "prevItem": {
+    "title": "NVIDIA Isaac Platform: The AI Brain Behind Intelligent Robots",
+    "permalink": "/hackathone/blog/nvidia-isaac-platform-ai-brain-for-robots"
+  },
+  "nextItem": {
+    "title": "Understanding ROS 2: The Foundation of Modern Humanoid Robotics",
+    "permalink": "/hackathone/blog/understanding-ros2-for-humanoid-robotics"
+  }
+}

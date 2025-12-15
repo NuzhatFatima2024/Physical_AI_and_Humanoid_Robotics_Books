@@ -1,0 +1,70 @@
+{
+  "permalink": "/hackathone/blog/from-modules-to-reality-integrating-humanoid-robotics-systems",
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/blog/2025-01-12-from-modules-to-reality-integrating-humanoid-robotics-systems.md",
+  "source": "@site/blog/2025-01-12-from-modules-to-reality-integrating-humanoid-robotics-systems.md",
+  "title": "From Modules to Reality: Integrating Humanoid Robotics Systems",
+  "description": "Creating a functional humanoid robot requires integrating multiple complex systems—from communication protocols to AI brains to natural language interfaces. This blog post explores how the four modules of our \"Physical AI & Humanoid Robotics\" series work together to create capable, intelligent humanoid systems.",
+  "date": "2025-01-12T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": false,
+      "label": "Integration",
+      "permalink": "/hackathone/blog/tags/integration",
+      "description": "System integration in robotics"
+    },
+    {
+      "inline": false,
+      "label": "Humanoid Robotics",
+      "permalink": "/hackathone/blog/tags/humanoid-robotics",
+      "description": "Articles about humanoid robotics, bipedal locomotion, and human-like robots"
+    },
+    {
+      "inline": false,
+      "label": "ROS 2",
+      "permalink": "/hackathone/blog/tags/ros2",
+      "description": "Robot Operating System 2 tutorials, tips, and development"
+    },
+    {
+      "inline": false,
+      "label": "Simulation",
+      "permalink": "/hackathone/blog/tags/simulation",
+      "description": "Robotics simulation, digital twins, and virtual testing environments"
+    },
+    {
+      "inline": false,
+      "label": "Artificial Intelligence",
+      "permalink": "/hackathone/blog/tags/ai",
+      "description": "Content about AI in robotics, machine learning, and autonomous systems"
+    },
+    {
+      "inline": false,
+      "label": "Vision-Language-Action",
+      "permalink": "/hackathone/blog/tags/vla",
+      "description": "Vision-language-action models for natural robot interaction"
+    }
+  ],
+  "readingTime": 3.96,
+  "hasTruncateMarker": true,
+  "authors": [],
+  "frontMatter": {
+    "slug": "from-modules-to-reality-integrating-humanoid-robotics-systems",
+    "title": "From Modules to Reality: Integrating Humanoid Robotics Systems",
+    "tags": [
+      "integration",
+      "humanoid-robotics",
+      "ros2",
+      "simulation",
+      "ai",
+      "vla"
+    ]
+  },
+  "unlisted": false,
+  "prevItem": {
+    "title": "Digital Twins in Robotics: Bridging Simulation and Reality",
+    "permalink": "/hackathone/blog/digital-twins-in-robotics-simulation-and-reality"
+  },
+  "nextItem": {
+    "title": "NVIDIA Isaac Platform: The AI Brain Behind Intelligent Robots",
+    "permalink": "/hackathone/blog/nvidia-isaac-platform-ai-brain-for-robots"
+  }
+}

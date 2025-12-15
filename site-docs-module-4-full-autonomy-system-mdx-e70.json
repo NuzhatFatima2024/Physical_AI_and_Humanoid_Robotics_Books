@@ -1,0 +1,27 @@
+{
+  "id": "module4/full-autonomy-system",
+  "title": "Full Autonomy System Design",
+  "description": "Introduction to Full Autonomy Architecture",
+  "source": "@site/docs/module4/full-autonomy-system.mdx",
+  "sourceDirName": "module4",
+  "slug": "/module4/full-autonomy-system",
+  "permalink": "/hackathone/docs/module4/full-autonomy-system",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module4/full-autonomy-system.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Vision + Language Fusion",
+    "permalink": "/hackathone/docs/module4/vision-language-fusion"
+  },
+  "next": {
+    "title": "Capstone: Autonomous Humanoid Project",
+    "permalink": "/hackathone/docs/module4/autonomous-humanoid-project"
+  }
+}

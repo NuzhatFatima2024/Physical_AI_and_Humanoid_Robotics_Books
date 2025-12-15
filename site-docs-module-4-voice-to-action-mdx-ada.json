@@ -1,0 +1,27 @@
+{
+  "id": "module4/voice-to-action",
+  "title": "Voice-to-Action Pipeline",
+  "description": "Introduction to Voice-to-Action Processing",
+  "source": "@site/docs/module4/voice-to-action.mdx",
+  "sourceDirName": "module4",
+  "slug": "/module4/voice-to-action",
+  "permalink": "/hackathone/docs/module4/voice-to-action",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module4/voice-to-action.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction to VLA Robots",
+    "permalink": "/hackathone/docs/module4/intro-vla-robots"
+  },
+  "next": {
+    "title": "Cognitive Planning with LLMs",
+    "permalink": "/hackathone/docs/module4/cognitive-planning"
+  }
+}

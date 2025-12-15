@@ -1,0 +1,27 @@
+{
+  "id": "module2/unity-hri",
+  "title": "Unity for Human-Robot Interaction",
+  "description": "Introduction to Unity in Robotics",
+  "source": "@site/docs/module2/unity-hri.mdx",
+  "sourceDirName": "module2",
+  "slug": "/module2/unity-hri",
+  "permalink": "/hackathone/docs/module2/unity-hri",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module2/unity-hri.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Simulated Sensors",
+    "permalink": "/hackathone/docs/module2/simulated-sensors"
+  },
+  "next": {
+    "title": "Hands-on: Humanoid Digital Twin",
+    "permalink": "/hackathone/docs/module2/humanoid-digital-twin"
+  }
+}

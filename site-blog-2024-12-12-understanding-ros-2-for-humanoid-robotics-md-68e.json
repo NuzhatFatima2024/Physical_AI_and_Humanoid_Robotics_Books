@@ -1,0 +1,67 @@
+{
+  "permalink": "/hackathone/blog/understanding-ros2-for-humanoid-robotics",
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/blog/2024-12-12-understanding-ros2-for-humanoid-robotics.md",
+  "source": "@site/blog/2024-12-12-understanding-ros2-for-humanoid-robotics.md",
+  "title": "Understanding ROS 2: The Foundation of Modern Humanoid Robotics",
+  "description": "Robot Operating System 2 (ROS 2) serves as the backbone of modern humanoid robotics projects. Unlike traditional robotics approaches, ROS 2 provides a flexible and robust framework for developing complex robotic applications that require sophisticated communication between multiple subsystems.",
+  "date": "2024-12-12T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": false,
+      "label": "ROS 2",
+      "permalink": "/hackathone/blog/tags/ros2",
+      "description": "Robot Operating System 2 tutorials, tips, and development"
+    },
+    {
+      "inline": false,
+      "label": "Robotics",
+      "permalink": "/hackathone/blog/tags/robotics",
+      "description": "General robotics topics"
+    },
+    {
+      "inline": false,
+      "label": "Humanoid Control",
+      "permalink": "/hackathone/blog/tags/humanoid-control",
+      "description": "Control systems for humanoid robots"
+    },
+    {
+      "inline": false,
+      "label": "Middleware",
+      "permalink": "/hackathone/blog/tags/middleware",
+      "description": "Communication middleware in robotics"
+    }
+  ],
+  "readingTime": 2.72,
+  "hasTruncateMarker": true,
+  "authors": [
+    {
+      "name": "Panaversity Team",
+      "title": "Robotics and AI Education",
+      "page": null,
+      "imageURL": "/hackathone/img/robotics-icon.png",
+      "key": "panaversity"
+    }
+  ],
+  "frontMatter": {
+    "slug": "understanding-ros2-for-humanoid-robotics",
+    "title": "Understanding ROS 2: The Foundation of Modern Humanoid Robotics",
+    "authors": [
+      "panaversity"
+    ],
+    "tags": [
+      "ros2",
+      "robotics",
+      "humanoid-control",
+      "middleware"
+    ]
+  },
+  "unlisted": false,
+  "prevItem": {
+    "title": "The Rise of Humanoid Robots - Transforming Industries and Society",
+    "permalink": "/hackathone/blog/the-rise-of-humanoid-robots"
+  },
+  "nextItem": {
+    "title": "Vision-Language-Action Models: The Future of Natural Human-Robot Interaction",
+    "permalink": "/hackathone/blog/vision-language-action-models-the-future-of-robotics"
+  }
+}

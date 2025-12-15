@@ -1,0 +1,27 @@
+{
+  "id": "module1/first-humanoid-controller",
+  "title": "Hands-on: Your First Humanoid Controller",
+  "description": "Overview",
+  "source": "@site/docs/module1/first-humanoid-controller.mdx",
+  "sourceDirName": "module1",
+  "slug": "/module1/first-humanoid-controller",
+  "permalink": "/hackathone/docs/module1/first-humanoid-controller",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module1/first-humanoid-controller.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "ROS 2 Packages, Launch Files & Parameters",
+    "permalink": "/hackathone/docs/module1/ros2-packages-launch"
+  },
+  "next": {
+    "title": "Introduction to the Digital Twin Concept",
+    "permalink": "/hackathone/docs/module2/intro-digital-twin"
+  }
+}

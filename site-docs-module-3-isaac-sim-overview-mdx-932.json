@@ -1,0 +1,27 @@
+{
+  "id": "module3/isaac-sim-overview",
+  "title": "NVIDIA Isaac Sim Overview",
+  "description": "Introduction to NVIDIA Isaac Sim",
+  "source": "@site/docs/module3/isaac-sim-overview.mdx",
+  "sourceDirName": "module3",
+  "slug": "/module3/isaac-sim-overview",
+  "permalink": "/hackathone/docs/module3/isaac-sim-overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module3/isaac-sim-overview.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Hands-on: Humanoid Digital Twin",
+    "permalink": "/hackathone/docs/module2/humanoid-digital-twin"
+  },
+  "next": {
+    "title": "Isaac ROS: Accelerated Humanoid Perception",
+    "permalink": "/hackathone/docs/module3/isaac-ros-perception"
+  }
+}

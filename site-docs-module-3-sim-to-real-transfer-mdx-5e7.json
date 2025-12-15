@@ -1,0 +1,27 @@
+{
+  "id": "module3/sim-to-real-transfer",
+  "title": "Sim-to-Real Transfer Techniques",
+  "description": "Introduction to Sim-to-Real Transfer",
+  "source": "@site/docs/module3/sim-to-real-transfer.mdx",
+  "sourceDirName": "module3",
+  "slug": "/module3/sim-to-real-transfer",
+  "permalink": "/hackathone/docs/module3/sim-to-real-transfer",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module3/sim-to-real-transfer.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Reinforcement Learning for Humanoid Motion",
+    "permalink": "/hackathone/docs/module3/reinforcement-learning"
+  },
+  "next": {
+    "title": "Hands-on: Navigation Demo",
+    "permalink": "/hackathone/docs/module3/navigation-demo"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "module4/vision-language-fusion",
+  "title": "Vision + Language Fusion",
+  "description": "Introduction to Vision-Language Fusion",
+  "source": "@site/docs/module4/vision-language-fusion.mdx",
+  "sourceDirName": "module4",
+  "slug": "/module4/vision-language-fusion",
+  "permalink": "/hackathone/docs/module4/vision-language-fusion",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module4/vision-language-fusion.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Cognitive Planning with LLMs",
+    "permalink": "/hackathone/docs/module4/cognitive-planning"
+  },
+  "next": {
+    "title": "Full Autonomy System Design",
+    "permalink": "/hackathone/docs/module4/full-autonomy-system"
+  }
+}

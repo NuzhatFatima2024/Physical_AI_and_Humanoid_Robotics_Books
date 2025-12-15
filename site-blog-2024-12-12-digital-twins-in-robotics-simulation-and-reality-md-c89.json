@@ -1,0 +1,70 @@
+{
+  "permalink": "/hackathone/blog/digital-twins-in-robotics-simulation-and-reality",
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/blog/2024-12-12-digital-twins-in-robotics-simulation-and-reality.md",
+  "source": "@site/blog/2024-12-12-digital-twins-in-robotics-simulation-and-reality.md",
+  "title": "Digital Twins in Robotics: Bridging Simulation and Reality",
+  "description": "Digital twins are revolutionizing how we develop, test, and deploy robotic systems. In humanoid robotics, where real-world testing can be dangerous and costly, digital twins provide a safe, scalable, and cost-effective solution for algorithm development, testing, and validation.",
+  "date": "2024-12-12T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": false,
+      "label": "Digital Twin",
+      "permalink": "/hackathone/blog/tags/digital-twin",
+      "description": "Digital twin technologies in robotics and simulation"
+    },
+    {
+      "inline": false,
+      "label": "Simulation",
+      "permalink": "/hackathone/blog/tags/simulation",
+      "description": "Robotics simulation, digital twins, and virtual testing environments"
+    },
+    {
+      "inline": false,
+      "label": "Gazebo",
+      "permalink": "/hackathone/blog/tags/gazebo",
+      "description": "Gazebo simulation platform for robotics"
+    },
+    {
+      "inline": false,
+      "label": "Unity",
+      "permalink": "/hackathone/blog/tags/unity",
+      "description": "Unity platform for robotics simulation"
+    },
+    {
+      "inline": false,
+      "label": "Robotics",
+      "permalink": "/hackathone/blog/tags/robotics",
+      "description": "General robotics topics"
+    }
+  ],
+  "readingTime": 3.16,
+  "hasTruncateMarker": true,
+  "authors": [
+    {
+      "name": "Panaversity Team",
+      "title": "Robotics and AI Education",
+      "page": null,
+      "imageURL": "/hackathone/img/robotics-icon.png",
+      "key": "panaversity"
+    }
+  ],
+  "frontMatter": {
+    "slug": "digital-twins-in-robotics-simulation-and-reality",
+    "title": "Digital Twins in Robotics: Bridging Simulation and Reality",
+    "authors": [
+      "panaversity"
+    ],
+    "tags": [
+      "digital-twin",
+      "simulation",
+      "gazebo",
+      "unity",
+      "robotics"
+    ]
+  },
+  "unlisted": false,
+  "nextItem": {
+    "title": "From Modules to Reality: Integrating Humanoid Robotics Systems",
+    "permalink": "/hackathone/blog/from-modules-to-reality-integrating-humanoid-robotics-systems"
+  }
+}

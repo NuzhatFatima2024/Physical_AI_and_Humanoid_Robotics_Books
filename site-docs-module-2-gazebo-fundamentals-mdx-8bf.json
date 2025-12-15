@@ -1,0 +1,27 @@
+{
+  "id": "module2/gazebo-fundamentals",
+  "title": "Gazebo Simulation Fundamentals",
+  "description": "Introduction to Gazebo",
+  "source": "@site/docs/module2/gazebo-fundamentals.mdx",
+  "sourceDirName": "module2",
+  "slug": "/module2/gazebo-fundamentals",
+  "permalink": "/hackathone/docs/module2/gazebo-fundamentals",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module2/gazebo-fundamentals.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction to the Digital Twin Concept",
+    "permalink": "/hackathone/docs/module2/intro-digital-twin"
+  },
+  "next": {
+    "title": "Creating Environments & Obstacles",
+    "permalink": "/hackathone/docs/module2/creating-environments"
+  }
+}
